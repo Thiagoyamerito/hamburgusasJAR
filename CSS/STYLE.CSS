@@ -1,0 +1,76 @@
+main{
+    background-color: #F0E491;
+    padding: 10px;
+}
+.contenedor_limite{
+    max-width: 80%;
+    margin: 0 auto;
+    box-shadow: 0 0 10px rgb(59, 59, 59);
+    border-radius: 8px;
+}
+.sectionUno{
+    text-align: center;
+}
+
+.seccion_tarjeta{
+    display: flex;
+    justify-content: center;
+
+}
+
+.tarjeta{
+    box-shadow: 0 0 10px #31694E;
+    border-radius: 8px;
+    width: 200px;
+    background-color: gray;
+    text-align: center;
+    margin: 20px;
+    padding-bottom: 10px;
+}
+.tarjeta p{
+    color: white;
+    margin: 0px 0px 5px 0px;
+
+}
+.tarjeta h3{
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+img{
+    width: 80%; 
+    margin-top: 15px;
+}
+button{
+    background-color: bisque;     /* Color principal */
+    color: gray;                  /* Texto en blanco */
+    border: none;                  /* Sin borde */
+    border-radius: 8px;            /* Bordes redondeados */
+    padding: 10px 20px;            /* Tamaño cómodo */
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.boton:hover{
+    color: black;
+    border: 1px solid black;
+
+}
+
+.parent {
+display: grid;
+grid-template-columns: repeat(5, 1fr);
+grid-template-rows: repeat(5, 1fr);
+grid-column-gap: 0px;
+grid-row-gap: 0px;
+height: 400px;
+
+}
+footer {
+  background-color: #31694E;
+  display: flex;
+  justify-content: center;  /* Centra en eje X */
+  align-items: center;      /* Centra en eje Y */
+  gap: 20px;                /* Espacio entre íconos */
+  padding: 20px 0;
+}
